@@ -4,13 +4,14 @@
 
 ## Start here
 
-- [README](README.md): 60-second quickstart, the store directory, and how to pick a store
+- [README](README.md): 60-second quickstart and a runnable catalog search
 - [AGENTS.md](AGENTS.md): what a coding agent needs to know before editing this project
 - [.env.example](.env.example): the one variable that selects a store
 
 ## mock.shop
 
-- [Store directory](https://mock.shop/llms.txt): every store, what it sells, and its API URL
+- Search for catalogs by product description with `shopDirectory.search(query: $query, limit: 3)` at `POST https://mock.shop/api/public/graphql`. Set `PUBLIC_STORE_DOMAIN` to the hostname from a matching `storefrontApiUrl`.
+- [Browse published catalogs](https://mock.shop/docs/get-started#choose)
 - [About mock.shop](https://shopify.dev/docs/storefronts/headless/mock-shop): the guide on shopify.dev
 - Storefront API endpoint per store: `POST https://<store>.mock.shop/api` with a JSON body; no access token
 - Per-store catalog: `https://<store>.mock.shop/llms.txt`
